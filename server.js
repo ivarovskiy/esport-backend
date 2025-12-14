@@ -8,8 +8,10 @@ const app = express();
 connectDB();
 
 app.use(express.json());
+const CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:3000';
+
 app.use(cors({
-    origin: 'http://localhost:3000'
+  origin: CLIENT_URL,
 }));
 
 app.use('/api/auth', require('./routes/auth'));
