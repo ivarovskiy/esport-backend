@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "photos": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvjMuQ4U6eWt7drhj6TqLHdmIertT4Nug7vw&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVHt7sNS8lQ6BM-MJXNpZ7dVskPf9HiLmApA&s",
+      "https://dmv.com.ua/wp-content/uploads/2022/05/stroitelstvo-obshestvenniy-1-1.jpg",
+      "https://jungle.ua/wp-content/webpc-passthru.php?src=https://jungle.ua/wp-content/uploads/2019/09/sportivni2.jpg&nocache=1"
+    ],
+    "name": "Басейн 'Waterpool'",
+    "description": "Спортивний басейн (Дніпро) в аквапарку Джунглі. Площа дзеркала води 400 кв.м., довжина 25 м., глибина 1.8-2.0 м.",
+    "adress": "просп. Гагаріна 1",
+    "contacts": "+38 (099)-731-28-61",
+    "workingHours": "Працюємо кожен день з 9:00 до 19:00",
+    "rating": 4
+  },
+  {
+    "id": 2,
+    "photos": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAfe1sqHluM4Gws-B2dKcwuBJMIBVmaSB2LQ&s",
+      "https://moscowseasons.com/uploads/2023/05/15/64624648e6b9d44b7e746ce4.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUbFAvCoGNSvCZy3hK8m62yoHagSybjyqQ3Q&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbUPtjIhP0he_hjuji1M7_nD2tNgfCA28wrg&s"
+    ],
+    "name": "Басейн '«OMGDnipro»'",
+    "description": "Відкритий літній басейн на базі відпочинку «OMGDnipro». Площа дзеркала води 300 кв.м., довжина 30 м., глибина 1.8-2.0 м.",
+    "adress": "вул. Пушкіна 2",
+    "contacts": "+38 (073)-265-45-32",
+    "workingHours": "Працюємо кожен день з 9:00 до 19:00",
+    "rating": 5
+  },
+  {
+    "id": 24,
+    "photos": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmn5OkoKi9q8nnfFZF7145WvKEwWsmJ3KGKQ&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYZQZXNhACTuZk43ZO1Ve9KLdYoqLKQ-p7Dg&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWMl4D9uSbDYGE8e8osska3nntlQypQxmmmQ&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWV0L1AsRdFEUIBvVdiGYQcckLSJTxIb-8ug&s"
+    ],
+    "name": "Волейбольна зала",
+    "description": "Волейбольний критий майданчик у спорткомплексі 'Локомотив'. Розміри стандартні",
+    "adress": "вул. Яворницького 3",
+    "contacts": "+38 (123)-456-78-91",
+    "workingHours": "Працюємо кожен день з 7:00 до 23:00",
+    "rating": 3
+  }
+]
